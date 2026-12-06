@@ -4,7 +4,7 @@
   "upstream": {
     "repository": "LOLBAS-Project/LOLBAS",
     "branch": "master",
-    "revision": "98a39d57b0a3873d635cd5594f2dbffa83891bc3"
+    "revision": "8818fdb616d0f9903f9060fc1ba3cbaa59164d94"
   },
   "site": {
     "url": "https://magicsword-io.github.io",
@@ -12,9 +12,9 @@
   },
   "hold": false,
   "reason": "upstream-changed",
-  "checkedAt": "2026-11-17T23:04:48.593Z",
-  "stateCommit": "133fcd725bb3a58bcf28960be2d99792c630c14d",
+  "checkedAt": "2026-12-06T18:23:38.825Z",
+  "stateCommit": "cb93e296b39ed82ccfee5adb965374882f9eceb2",
   "mergeEventIds": [],
-  "deployedAt": "2026-11-17T23:07:06.867Z",
-  "runId": "44196071887"
+  "deployedAt": "2026-12-06T18:25:44.273Z",
+  "runId": "47684957009"
 }
